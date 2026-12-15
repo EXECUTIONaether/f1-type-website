@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>F1 ARCHIVE // CONSTRUCTORS</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .columns-board {
+            padding: 40px 24px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        .teams-column-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 24px;
+            margin-top: 24px;
+        }
+        .team-col-card {
+            background: var(--bg-paper);
+            color: var(--ink-dark);
+            border: 2px solid var(--ink-dark);
+            border-radius: 10px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .team-col-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+        }
+        .team-photo-container {
+            height: 460px;
+            background-color: #1a1a1d;
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center;
+            position: relative;
+            border-bottom: 2px solid var(--ink-dark);
+        }
+        .team-content {
+            padding: 18px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="top-bar">
+        <span>GARAGE BLUEPRINTS // COMPLETE CONSTRUCTOR MANIFEST</span>
+        <span>2026 FIA FORMULA ONE WORLD CHAMPIONSHIP</span>
+    </div>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">F1 // ARCHIVE</a>
+        <nav class="nav-links">
+            <a href="index.html">Latest</a>
+            <a href="video.html">Video</a>
+            <a href="grill-the-grid.html">Grill The Grid</a>
+            <a href="drivers.html">Drivers</a>
+            <a href="teams.html" class="active">Teams</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="schedule.html">Schedule</a>
+        </nav>
+    </header>
+
+    <section class="columns-board">
+        <div class="search-controls" style="margin-top: 20px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between;">
+            <input
+                type="search"
+                id="teamSearchInput"
+                placeholder="Search team, HQ city, driver, or power unit..."
+                aria-label="Search teams"
+                style="flex: 1; min-width: 240px; max-width: 460px; padding: 10px 14px; font-family: var(--mono, monospace); font-size: 13px; background: var(--bg-paper, #f4f1ea); color: var(--ink-dark, #111114); border: 2px solid var(--ink-dark, #111114); border-radius: 8px;"
+            >
+            <span id="teamCountLabel" style="font-size: 12px; color: #aaa;">SHOWING 11 OF 11 CONSTRUCTORS</span>
+        </div>
+        <div class="section-header">
+            <div>
+                <span class="pill-tag">COMPLETE GRID // 11 CONSTRUCTORS</span>
+                <h1 class="section-title" style="margin-top:10px; font-size:38px;">2026 TEAM COLUMNS</h1>
+            </div>
+            <span style="font-family:var(--hand); font-size:26px; color:var(--safety-orange);">"Wind tunnels, carbon weave & 1.8s pit stops."</span>
+        </div>
+
+        <div class="teams-column-grid">
+            <!-- 1. RED BULL RACING -->
+            <article class="team-col-card">
+                <div class="thermal-top" style="padding: 12px 16px; background: var(--bg-paper);">
+                    <span>MILTON KEYNES // UK</span>
+                    <span>EST. 2005</span>
+                </div>
+                <div class="team-photo-container" style="background-image: url('red bull.jpg');">
+                    <span class="pill-tag" style="position: absolute; bottom: 12px; left: 12px;">RED BULL FORD</span>
+                </div>
+                <div class="team-content">
+                    <h2 style="font-family: var(--display); font-size: 24px; line-height: 1;">ORACLE RED BULL RACING</h2>
+                    <p style="font-size: 11px; color: #555;">DRIVERS: VERSTAPPEN // HADJAR</p>
+                    <p class="handwritten-note" style="margin-top:0;">"New Red Bull Ford power unit era with sub-2s pit stop precision."</p>
+                    <div class="barcode" style="margin-top: 6px;"></div>
+                </div>
+            </article>
+
+            <!-- 2. MERCEDES -->
+            <article class="team-col-card">
+                <div class="thermal-top" style="padding: 12px 16px; background: var(--bg-paper);">
+                    <span>BRACKLEY // UK</span>
+                    <span>EST. 2010</span>
+                </div>
+                <div class="team-photo-container" style="background-image: url('mercedes.jpg');">
+                    <span class="pill-tag" style="position: absolute; bottom: 12px; left: 12px;">MERCEDES-AMG</span>
+                </div>
+                <div class="team-content">
+                    <h2 style="font-family: var(--display); font-size: 24px; line-height: 1;">MERCEDES-AMG PETRONAS</h2>
+                    <p style="font-size: 11px; color: #555;">DRIVERS: RUSSELL // ANTONELLI</p>
+                    <p class="handwritten-note" style="margin-top:0;">"Silver Arrows blending veteran leadership with raw rookie speed."</p>
+                    <div class="barcode" style="margin-top: 6px;"></div>
+                </div>
+            </article>
+
+            <!-- 3. FERRARI -->
+            <article class="team-col-card">
+                <div class="thermal-top" style="padding: 12px 16px; background: var(--bg-paper);">
+                    <span>MARANELLO // ITA</span>
+                    <span>EST. 1950</span>
+                </div>
+                <div class="team-photo-container" style="background-image: url('ferrari.jpg');">
+                    <span class="pill-tag" style="position: absolute; bottom: 12px; left: 12px;">FERRARI 066</span>
+                </div>
+                <div class="team-content">
+                    <h2 style="font-family: var(--display); font-size: 24px; line-height: 1;">SCUDERIA FERRARI HP</h2>
+                    <p style="font-size: 11px; color: #555;">DRIVERS: LECLERC // HAMILTON</p>
+                    <p class="handwritten-note" style="margin-top:0;">"Iconic scarlet red with a blockbuster driver pairing."</p>
+                    <div class="barcode" style="margin-top: 6px;"></div>
+                </div>
+            </article>
+
+            <!-- 4. MCLAREN -->
+            <article class="team-col-card">
+                <div class="thermal-top" style="padding: 12px 16px; background: var(--bg-paper);">
+                    <span>WOKING // UK</span>
+                    <span>EST. 1966</span>
+                </div>
+                <div class="team-photo-container" style="background-image: url('mclaren.jpg');">
+                    <span class="pill-tag" style="position: absolute; bottom: 12px; left: 12px;">MERCEDES</span>
+                </div>
+                <div class="team-content">
+                    <h2 style="font-family: var(--display); font-size: 24px; line-height: 1;">MCLAREN F1 TEAM</h2>
+                    <p style="font-size: 11px; color: #555;">DRIVERS: NORRIS // PIASTRI</p>
+                    <p class="handwritten-note" style="margin-top:0;">"Papaya benchmark in high-speed aero efficiency."</p>
+                    <div class="barcode" style="margin-top: 6px;"></div>
+                </div>
+            </article>
+
+            <!-- 5. ASTON MARTIN -->
+            <article class="team-col-card">
+                <div class="thermal-top" style="padding: 12px 16px; background: var(--bg-paper);">
+                    <span>SILVERSTONE // UK</span>
+                    <span>EST. 2021</span>
+                </div>
+                <div class="team-photo-container" style="background-image: url('aston martin.jpg');">
+                    <span class="pill-tag" style="position: absolute; bottom: 12px; left: 12px;">HONDA WORKS</span>
+                </div>
+                <div class="team-content">
+                    <h2 style="font-family: var(--display); font-size: 24px; line-height: 1;">ASTON MARTIN ARAMCO</h2>
+                    <p style="font-size: 11px; color: #555;">DRIVERS: ALONSO // STROLL</p>
+                    <p class="handwritten-note" style="margin-top:0;">"Full Honda works partnership in British Racing Green."</p>
+                    <div class="barcode" style="margin-top: 6px;"></div>
+                </div>
+            </article>
+
+            <!-- 6. ALPINE -->
+            <article class="team-col-card">
+                <div class="thermal-top" style="padding: 12px 16px; background: var(--bg-paper);">
+                    <span>ENSTONE // UK</span>
+                    <span>EST. 1986</span>
+                </div>
+                <div class="team-photo-container" style="background-image: url('alpine.jpg');">
+                    <span class="pill-tag" style="position: absolute; bottom: 12px; left: 12px;">MERCEDES</span>
+                </div>
+                <div class="team-content">
+                    <h2 style="font-family: var(--display); font-size: 24px; line-height: 1;">BWT ALPINE F1 TEAM</h2>
+                    <p style="font-size: 11px; color: #555;">DRIVERS: GASLY // COLAPINTO</p>
+                    <p class="handwritten-note" style="margin-top:0;">"Fresh customer power-unit era with aggressive chassis packaging."</p>
+                    <div class="barcode" style="margin-top: 6px;"></div>
+                </div>
+            </article>
+
+            <!-- 7. WILLIAMS -->
+            <article class="team-col-card">
+                <div class="thermal-top" style="padding: 12px 16px; background: var(--bg-paper);">
+                    <span>GROVE // UK</span>
+                    <span>EST. 1977</span>
+                </div>
+                <div class="team-photo-container" style="background-image: url('williams.jpg');">
+                    <span class="pill-tag" style="position: absolute; bottom: 12px; left: 12px;">MERCEDES</span>
+                </div>
+                <div class="team-content">
+                    <h2 style="font-family: var(--display); font-size: 24px; line-height: 1;">WILLIAMS RACING</h2>
+                    <p style="font-size: 11px; color: #555;">DRIVERS: ALBON // SAINZ</p>
+                    <p class="handwritten-note" style="margin-top:0;">"Heritage Grove outfit surging back up the midfield."</p>
+                    <div class="barcode" style="margin-top: 6px;"></div>
+                </div>
+            </article>
+
+            <!-- 8. RACING BULLS -->
+            <article class="team-col-card">
+                <div class="thermal-top" style="padding: 12px 16px; background: var(--bg-paper);">
+                    <span>FAENZA // ITA</span>
+                    <span>EST. 2006</span>
+                </div>
+                <div class="team-photo-container" style="background-image: url('racing bulls.jpg');">
+                    <span class="pill-tag" style="position: absolute; bottom: 12px; left: 12px;">RED BULL FORD</span>
+                </div>
+                <div class="team-content">
+                    <h2 style="font-family: var(--display); font-size: 24px; line-height: 1;">VISA CASH APP RACING BULLS</h2>
+                    <p style="font-size: 11px; color: #555;">DRIVERS: LAWSON // LINDBLAD</p>
+                    <p class="handwritten-note" style="margin-top:0;">"Faenza's proving ground for next-gen speed."</p>
+                    <div class="barcode" style="margin-top: 6px;"></div>
+                </div>
+            </article>
+
+            <!-- 9. AUDI -->
+            <article class="team-col-card">
+                <div class="thermal-top" style="padding: 12px 16px; background: var(--bg-paper);">
+                    <span>HINWIL // SUI</span>
+                    <span>EST. 2026</span>
+                </div>
+                <div class="team-photo-container" style="background-image: url('audi.jpg');">
+                    <span class="pill-tag" style="position: absolute; bottom: 12px; left: 12px;">AUDI WORKS</span>
+                </div>
+                <div class="team-content">
+                    <h2 style="font-family: var(--display); font-size: 24px; line-height: 1;">AUDI F1 TEAM</h2>
+                    <p style="font-size: 11px; color: #555;">DRIVERS: HÜLKENBERG // BORTOLETO</p>
+                    <p class="handwritten-note" style="margin-top:0;">"Four rings enter the grid with a bespoke Neuburg power unit."</p>
+                    <div class="barcode" style="margin-top: 6px;"></div>
+                </div>
+            </article>
+
+            <!-- 10. HAAS -->
+            <article class="team-col-card">
+                <div class="thermal-top" style="padding: 12px 16px; background: var(--bg-paper);">
+                    <span>KANNAPOLIS // USA</span>
+                    <span>EST. 2016</span>
+                </div>
+                <div class="team-photo-container" style="background-image: url('haas.jpg');">
+                    <span class="pill-tag" style="position: absolute; bottom: 12px; left: 12px;">FERRARI</span>
+                </div>
+                <div class="team-content">
+                    <h2 style="font-family: var(--display); font-size: 24px; line-height: 1;">MONEYGRAM HAAS F1 TEAM</h2>
+                    <p style="font-size: 11px; color: #555;">DRIVERS: OCON // BEARMAN</p>
+                    <p class="handwritten-note" style="margin-top:0;">"Punching above their weight with sharp Sunday execution."</p>
+                    <div class="barcode" style="margin-top: 6px;"></div>
+                </div>
+            </article>
+
+            <!-- 11. CADILLAC -->
+            <article class="team-col-card">
+                <div class="thermal-top" style="padding: 12px 16px; background: var(--bg-paper);">
+                    <span>SILVERSTONE // USA</span>
+                    <span>EST. 2026</span>
+                </div>
+                <div class="team-photo-container" style="background-image: url('cadillac.jpg');">
+                    <span class="pill-tag" style="position: absolute; bottom: 12px; left: 12px;">FERRARI</span>
+                </div>
+                <div class="team-content">
+                    <h2 style="font-family: var(--display); font-size: 24px; line-height: 1;">CADILLAC F1 TEAM</h2>
+                    <p style="font-size: 11px; color: #555;">DRIVERS: PÉREZ // BOTTAS</p>
+                    <p class="handwritten-note" style="margin-top:0;">"Formula 1's 11th constructor brings American muscle to the grid."</p>
+                    <div class="barcode" style="margin-top: 6px;"></div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+
+    <footer class="f1-footer">
+        <span>© 2026 F1 ARCHIVE PROJECT // COMPLETE CONSTRUCTORS MANIFEST</span>
+        <a href="#" id="reopenDisclaimerBtn" style="color:inherit; text-decoration:underline;">FAN DISCLAIMER</a>
+        <span>ALL 11 TEAMS VERIFIED</span>
+    </footer>
+</body>
+</html>

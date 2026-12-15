@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>F1 ARCHIVE // VIDEO REELS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="top-bar">
+        <span>F1 FILM VAULT // 24FPS ARCHIVE</span>
+        <span>ONBOARD & PIT WALL AUDIO</span>
+    </div>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">F1 // ARCHIVE</a>
+        <nav class="nav-links">
+            <a href="index.html">Latest</a>
+            <a href="video.html" class="active">Video</a>
+            <a href="grill-the-grid.html">Grill The Grid</a>
+            <a href="drivers.html">Drivers</a>
+            <a href="teams.html">Teams</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="schedule.html">Schedule</a>
+        </nav>
+    </header>
+
+    <section class="content-section">
+        <div class="section-header">
+            <h1 class="section-title">PADDOCK FILM REELS</h1>
+            <span style="font-size:12px; color:var(--safety-orange);">SELECT CATEGORY</span>
+        </div>
+
+        <div class="filter-bar">
+            <button class="filter-btn active" data-filter="all">ALL REELS (04)</button>
+            <button class="filter-btn" data-filter="onboard">ONBOARDS</button>
+            <button class="filter-btn" data-filter="radio">TEAM RADIO</button>
+            <button class="filter-btn" data-filter="tech">TECH & AERO</button>
+        </div>
+
+        <div class="grid-container" id="videoGrid">
+            <div class="thermal-card video-item" data-cat="onboard">
+                <div class="thermal-top">
+                    <span>REEL #001 // ONBOARD</span>
+                    <span>03:45</span>
+                </div>
+                <div class="polaroid-frame" style="height:170px; background:url('race.png') center/cover;">
+                    <span class="pill-tag" style="font-size:14px;">▶ PLAY REEL</span>
+                </div>
+                <h3 style="font-family:var(--display); font-size:20px;">MONACO POLE LAP: INCHES FROM THE ARMCO</h3>
+                <p style="font-size:12px;">Uncut helmet-cam telemetry through Swimming Pool chicane.</p>
+                <div class="barcode"></div>
+            </div>
+
+            <div class="thermal-card video-item" data-cat="radio">
+                <div class="thermal-top">
+                    <span>REEL #002 // TEAM RADIO</span>
+                    <span>05:12</span>
+                </div>
+                <div class="polaroid-frame" style="height:170px; background:url('side.png') center/cover;">
+                    <span class="pill-tag" style="font-size:14px;">▶ PLAY REEL</span>
+                </div>
+                <h3 style="font-family:var(--display); font-size:20px;">"BOX, BOX!" — CHAOTIC RAIN STRATEGY CALLS</h3>
+                <p style="font-size:12px;">Best pit-wall radio exchanges when inters vs slicks decided the podium.</p>
+                <div class="barcode"></div>
+            </div>
+
+            <div class="thermal-card video-item" data-cat="tech">
+                <div class="thermal-top">
+                    <span>REEL #003 // TECH</span>
+                    <span>07:20</span>
+                </div>
+                <div class="polaroid-frame" style="height:170px; background: url('f1 ong.jpg'); background-size: cover; background-position: center;">
+                    <span class="pill-tag" style="font-size:14px;">▶ PLAY REEL</span>
+                </div>
+                <h3 style="font-family:var(--display); font-size:20px;">FLOW-VIS PAINT & FLEXI-WING BREAKDOWN</h3>
+                <p style="font-size:12px;">Slow-motion wind-tunnel footage showing vortex shedding off the floor edge.</p>
+                <div class="barcode"></div>
+            </div>
+
+            <div class="thermal-card video-item" data-cat="onboard">
+                <div class="thermal-top">
+                    <span>REEL #004 // ONBOARD</span>
+                    <span>04:08</span>
+                </div>
+                <div class="polaroid-frame" style="height:170px; background:url('f1-2 ong.jpg') center/cover;">
+                    <span class="pill-tag" style="font-size:14px;">▶ PLAY REEL</span>
+                </div>
+                <h3 style="font-family:var(--display); font-size:20px;">EAU ROUGE AT 315 KM/H: NIGHT VISION</h3>
+                <p style="font-size:12px;">Sparks flying off the titanium skid blocks at Spa-Francorchamps.</p>
+                <div class="barcode"></div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="f1-footer">
+        <span>© 2026 F1 ARCHIVE PROJECT // 35MM FILM VAULT</span>
+        <a href="#" id="reopenDisclaimerBtn" style="color:inherit; text-decoration:underline;">FAN DISCLAIMER</a>
+        <span>24 FRAMES PER SECOND</span>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>F1 ARCHIVE // GRID</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .columns-board {
+            padding: 40px 24px;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+        .drivers-column-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 24px;
+            margin-top: 24px;
+        }
+        .driver-col-card {
+            background: var(--bg-paper);
+            color: var(--ink-dark);
+            border: 2px solid var(--ink-dark);
+            border-radius: 10px;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .driver-col-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+        }
+        .driver-photo-container {
+            height: 460px;
+            background-color: #1a1a1d;
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center top;
+            position: relative;
+            border-bottom: 2px solid var(--ink-dark);
+        }
+        .driver-content {
+            padding: 18px;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="top-bar">
+        <span>PADDOCK DOSSIERS // FULL GRID MANIFEST</span>
+        <span>2026 FIA FORMULA ONE WORLD CHAMPIONSHIP</span>
+    </div>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">F1 // ARCHIVE</a>
+        <nav class="nav-links">
+            <a href="index.html">Latest</a>
+            <a href="video.html">Video</a>
+            <a href="grill-the-grid.html">Grill The Grid</a>
+            <a href="drivers.html" class="active">Drivers</a>
+            <a href="teams.html">Teams</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="schedule.html">Schedule</a>
+        </nav>
+    </header>
+
+    <section class="columns-board">
+        <div class="search-controls" style="margin-top: 20px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between;">
+            <input
+                type="search"
+                id="driverSearchInput"
+                placeholder="Search driver, team, country, or #number..."
+                aria-label="Search drivers"
+                style="flex: 1; min-width: 240px; max-width: 460px; padding: 10px 14px; font-family: var(--mono, monospace); font-size: 13px; background: var(--bg-paper, #f4f1ea); color: var(--ink-dark, #111114); border: 2px solid var(--ink-dark, #111114); border-radius: 8px;"
+            >
+            <span id="driverCountLabel" style="font-size: 12px; color: #aaa;">SHOWING 22 OF 22 DRIVERS</span>
+        </div>
+        <div class="section-header">
+            <div>
+                <span class="pill-tag">COMPLETE GRID // 22 DRIVERS</span>
+                <h1 class="section-title" style="margin-top:10px; font-size:38px;">2026 DRIVER COLUMNS</h1>
+            </div>
+            <span style="font-family:var(--hand); font-size:26px; color:var(--safety-orange);">"Uncut posture & telemetry."</span>
+        </div>
+
+        <div class="drivers-column-grid">
+            <!-- 1. RED BULL RACING -->
+            <article class="driver-col-card">
+                <div class="thermal-top" style="padding: 12px 16px; background: var(--bg-paper);">
+                    <span>PASS #03 // NED</span>
+                    <span>RED BULL RACING</span>
+                </div>
+                <div class="driver-photo-container" style="background-image: url('max ong.jpg');">
+                    <span class="pill-tag" style="position: absolute; bottom: 12px; left: 12px;">#03</span>
+                </div>
+                <div class="driver-content">
+                    <h2 style="font-family: var(--display); font-size: 24px; line-height: 1;">MAX VERSTAPPEN</h2>
+                    <p style="font-size: 11px; color: #555;">WORLD CHAMPION // RED BULL FORD</p>
+                    <p class="handwritten-note" style="margin-top:0;">"Relentless wet-weather pace and laser precision."</p>
+                    <div class="barcode" style="margin-top: 6px;"></div>
+                </div>
+            </article>
+
+            <article class="driver-col-card">
+                <div class="thermal-top" style="padding: 12px 16px; background: var(--bg-paper);">
+                    <span>PASS #06 // FRA</span>
+                    <span>RED BULL RACING</span>
+                </div>
+                <div class="driver-photo-container" style="background-image: url('hadjar ong.jpg');">
+                    <span class="pill-tag" style="position: absolute; bottom: 12px; left: 12px;">#06</span>
+                </div>
+                <div class="driver-content">
+                    <h2 style="font-family: var(--display); font-size: 24px; line-height: 1;">ISACK HADJAR</h2>
+                    <p style="font-size: 11px; color: #555;">PROMOTED ROOKIE // RED BULL FORD</p>
+                    <p class="handwritten-note" style="margin-top:0;">"Earned his Red Bull seat after stellar podium drives."</p>
+                    <div class="barcode" style="margin-top: 6px;"></div>
+                </div>
+            </article>
+
+            <!-- 2. MERCEDES -->
+            <article class="driver-col-card">
+                <div class="thermal-top" style="padding: 12px 16px; background: var(--bg-paper);">
+                    <span>PASS #63 // GBR</span>
+                    <span>MERCEDES</span>
+                </div>
+                <div class="driver-photo-container" style="background-image: url('rusell ong.jpg');">
+                    <span class="pill-tag" style="position: absolute; bottom: 12px; left: 12px;">#63</span>
+                </div>
+                <div class="driver-content">
+                    <h2 style="font-family: var(--display); font-size: 24px; line-height: 1;">GEORGE RUSSELL</h2>
+                    <p style="font-size: 11px; color: #555;">SILVER ARROWS // MERCEDES-AMG</p>
+                    <p class="handwritten-note" style="margin-top:0;">"Qualifying master and team leader. No idea why Toto hates him."</p>
+                    <div class="barcode" style="margin-top: 6px;"></div>
+                </div>
+            </article>
+
+            <article class="driver-col-card">
+                <div class="thermal-top" style="padding: 12px 16px; background: var(--bg-paper);">
+                    <span>PASS #12 // ITA</span>
+                    <span>MERCEDES</span>
+                </div>
+                <div class="driver-photo-container" style="background-image: url('antonelli ong.jpg');">
+                    <span class="pill-tag" style="position: absolute; bottom: 12px; left: 12px;">#12</span>
+                </div>
+                <div class="driver-content">
+                    <h2 style="font-family: var(--display); font-size: 24px; line-height: 1;">KIMI ANTONELLI</h2>
+                    <p style="font-size: 11px; color: #555;">RISING STAR // MERCEDES-AMG</p>
+                    <p class="handwritten-note" style="margin-top:0;">"Exceptional rookie campaign converted into podiums."</p>
+                    <div class="barcode" style="margin-top: 6px;"></div>
+                </div>
+            </article>
+
+            <!-- 3. FERRARI -->
+            <article class="driver-col-card">
+                <div class="thermal-top" style="padding: 12px 16px; background: var(--bg-paper);">
+                    <span>PASS #16 // MON</span>
+                    <span>FERRARI</span>
+                </div>
+                <div class="driver-photo-container" style="background-image: url('leclrec ong.jpg');">
+                    <span class="pill-tag" style="position: absolute; bottom: 12px; left: 12px;">#16</span>
+                </div>
+                <div class="driver-content">
+                    <h2 style="font-family: var(--display); font-size: 24px; line-height: 1;">CHARLES LECLERC</h2>
+                    <p style="font-size: 11px; color: #555;">SCUDERIA FERRARI HP</p>
+                    <p class="handwritten-note" style="margin-top:0;">"Brushes barriers by millimeters on Saturday afternoons."</p>
+                    <div class="barcode" style="margin-top: 6px;"></div>
+                </div>
+            </article>
+
+            <article class="driver-col-card">
+                <div class="thermal-top" style="padding: 12px 16px; background: var(--bg-paper);">
+                    <span>PASS #44 // GBR</span>
+                    <span>FERRARI</span>
+                </div>
+                <div class="driver-photo-container" style="background-image: url('hamilton ong.jpg');">
+                    <span class="pill-tag" style="position: absolute; bottom: 12px; left: 12px;">#44</span>
+                </div>
+                <div class="driver-content">
+                    <h2 style="font-family: var(--display); font-size: 24px; line-height: 1;">LEWIS HAMILTON</h2>
+                    <p style="font-size: 11px; color: #555;">7X CHAMPION // SCUDERIA FERRARI HP</p>
+                    <p class="handwritten-note" style="margin-top:0;">"New chapter in scarlet red. Untouchable in the wet."</p>
+                    <div class="barcode" style="margin-top: 6px;"></div>
+                </div>
+            </article>
+
+            <!-- 4. MCLAREN -->
+            <article class="driver-col-card">
+                <div class="thermal-top" style="padding: 12px 16px; background: var(--bg-paper);">
+                    <span>PASS #01 // GBR</span>
+                    <span>MCLAREN</span>
+                </div>
+                <div class="driver-photo-container" style="background-image: url('norris ong.jpg');">
+                    <span class="pill-tag" style="position: absolute; bottom: 12px; left: 12px;">#01</span>
+                </div>
+                <div class="driver-content">
+                    <h2 style="font-family: var(--display); font-size: 24px; line-height: 1;">LANDO NORRIS</h2>
+                    <p style="font-size: 11px; color: #555;">PAPAYA ERA // MERCEDES</p>
+                    <p class="handwritten-note" style="margin-top:0;">"Carries insane minimum speed through fast sweepers."</p>
+                    <div class="barcode" style="margin-top: 6px;"></div>
+                </div>
+            </article>
+
+            <article class="driver-col-card">
+                <div class="thermal-top" style="padding: 12px 16px; background: var(--bg-paper);">
+                    <span>PASS #81 // AUS</span>
+                    <span>MCLAREN</span>
+                </div>
+                <div class="driver-photo-container" style="background-image: url('piastri ong.jpg');">
+                    <span class="pill-tag" style="position: absolute; bottom: 12px; left: 12px;">#81</span>
+                </div>
+                <div class="driver-content">
+                    <h2 style="font-family: var(--display); font-size: 24px; line-height: 1;">OSCAR PIASTRI</h2>
+                    <p style="font-size: 11px; color: #555;">PAPAYA ERA // MERCEDES</p>
+                    <p class="handwritten-note" style="margin-top:0;">"Ice-cool demeanor under heavy title pressure."</p>
+                    <div class="barcode" style="margin-top: 6px;"></div>
+                </div>
+            </article>
+
+            <!-- 5. ASTON MARTIN -->
+            <article class="driver-col-card">
+                <div class="thermal-top" style="padding: 12px 16px; background: var(--bg-paper);">
+                    <span>PASS #14 // ESP</span>
+                    <span>ASTON MARTIN</span>
+                </div>
+                <div class="driver-photo-container" style="background-image: url('alonso ong.jpg');">
+                    <span class="pill-tag" style="position: absolute; bottom: 12px; left: 12px;">#14</span>
+                </div>
+                <div class="driver-content">
+                    <h2 style="font-family: var(--display); font-size: 24px; line-height: 1;">FERNANDO ALONSO</h2>
+                    <p style="font-size: 11px; color: #555;">HONDA POWER // VETERAN</p>
+                    <p class="handwritten-note" style="margin-top:0;">"Unmatched racecraft and tactical intelligence."</p>
+                    <div class="barcode" style="margin-top: 6px;"></div>
+                </div>
+            </article>
+
+            <article class="driver-col-card">
+                <div class="thermal-top" style="padding: 12px 16px; background: var(--bg-paper);">
+                    <span>PASS #18 // CAN</span>
+                    <span>ASTON MARTIN</span>
+                </div>
+                <div class="driver-photo-container" style="background-image: url('stroll ong.jpg');">
+                    <span class="pill-tag" style="position: absolute; bottom: 12px; left: 12px;">#18</span>
+                </div>
+                <div class="driver-content">
+                    <h2 style="font-family: var(--display); font-size: 24px; line-height: 1;">LANCE STROLL</h2>
+                    <p style="font-size: 11px; color: #555;">HONDA POWER</p>
+                    <p class="handwritten-note" style="margin-top:0;">"Always dangerous in chaotic wet conditions."</p>
+                    <div class="barcode" style="margin-top: 6px;"></div>
+                </div>
+            </article>
+
+            <!-- 6. ALPINE -->
+            <article class="driver-col-card">
+                <div class="thermal-top" style="padding: 12px 16px; background: var(--bg-paper);">
+                    <span>PASS #10 // FRA</span>
+                    <span>ALPINE</span>
+                </div>
+                <div class="driver-photo-container" style="background-image: url('gasly ong.jpg');">
+                    <span class="pill-tag" style="position: absolute; bottom: 12px; left: 12px;">#10</span>
+                </div>
+                <div class="driver-content">
+                    <h2 style="font-family: var(--display); font-size: 24px; line-height: 1;">PIERRE GASLY</h2>
+                    <p style="font-size: 11px; color: #555;">ALPINE-MERCEDES</p>
+                    <p class="handwritten-note" style="margin-top:0;">"Extracts maximum performance from tricky chassis."</p>
+                    <div class="barcode" style="margin-top: 6px;"></div>
+                </div>
+            </article>
+
+            <article class="driver-col-card">
+                <div class="thermal-top" style="padding: 12px 16px; background: var(--bg-paper);">
+                    <span>PASS #43 // ARG</span>
+                    <span>ALPINE</span>
+                </div>
+                <div class="driver-photo-container" style="background-image: url('colapinto ong.jpg');">
+                    <span class="pill-tag" style="position: absolute; bottom: 12px; left: 12px;">#43</span>
+                </div>
+                <div class="driver-content">
+                    <h2 style="font-family: var(--display); font-size: 24px; line-height: 1;">FRANCO COLAPINTO</h2>
+                    <p style="font-size: 11px; color: #555;">ALPINE-MERCEDES</p>
+                    <p class="handwritten-note" style="margin-top:0;">"Fearless wheel-to-wheel racer in his full-season debut."</p>
+                    <div class="barcode" style="margin-top: 6px;"></div>
+                </div>
+            </article>
+
+            <!-- 7. WILLIAMS -->
+            <article class="driver-col-card">
+                <div class="thermal-top" style="padding: 12px 16px; background: var(--bg-paper);">
+                    <span>PASS #23 // THA</span>
+                    <span>WILLIAMS</span>
+                </div>
+                <div class="driver-photo-container" style="background-image: url('albon ong.jpg');">
+                    <span class="pill-tag" style="position: absolute; bottom: 12px; left: 12px;">#23</span>
+                </div>
+                <div class="driver-content">
+                    <h2 style="font-family: var(--display); font-size: 24px; line-height: 1;">ALEXANDER ALBON</h2>
+                    <p style="font-size: 11px; color: #555;">WILLIAMS-MERCEDES</p>
+                    <p class="handwritten-note" style="margin-top:0;">"Carries the Grove squad through intelligent strategy."</p>
+                    <div class="barcode" style="margin-top: 6px;"></div>
+                </div>
+            </article>
+
+            <article class="driver-col-card">
+                <div class="thermal-top" style="padding: 12px 16px; background: var(--bg-paper);">
+                    <span>PASS #55 // ESP</span>
+                    <span>WILLIAMS</span>
+                </div>
+                <div class="driver-photo-container" style="background-image: url('sainz ong.jpg');">
+                    <span class="pill-tag" style="position: absolute; bottom: 12px; left: 12px;">#55</span>
+                </div>
+                <div class="driver-content">
+                    <h2 style="font-family: var(--display); font-size: 24px; line-height: 1;">CARLOS SAINZ</h2>
+                    <p style="font-size: 11px; color: #555;">WILLIAMS-MERCEDES</p>
+                    <p class="handwritten-note" style="margin-top:0;">"Smooth operator leading Williams' new technical era."</p>
+                    <div class="barcode" style="margin-top: 6px;"></div>
+                </div>
+            </article>
+
+            <!-- 8. RACING BULLS -->
+            <article class="driver-col-card">
+                <div class="thermal-top" style="padding: 12px 16px; background: var(--bg-paper);">
+                    <span>PASS #30 // NZL</span>
+                    <span>RACING BULLS</span>
+                </div>
+                <div class="driver-photo-container" style="background-image: url('lawson ong.jpg');">
+                    <span class="pill-tag" style="position: absolute; bottom: 12px; left: 12px;">#30</span>
+                </div>
+                <div class="driver-content">
+                    <h2 style="font-family: var(--display); font-size: 24px; line-height: 1;">LIAM LAWSON</h2>
+                    <p style="font-size: 11px; color: #555;">RED BULL FORD</p>
+                    <p class="handwritten-note" style="margin-top:0;">"Hard-nosed racer who thrives under pressure."</p>
+                    <div class="barcode" style="margin-top: 6px;"></div>
+                </div>
+            </article>
+
+            <article class="driver-col-card">
+                <div class="thermal-top" style="padding: 12px 16px; background: var(--bg-paper);">
+                    <span>PASS #41 // GBR</span>
+                    <span>RACING BULLS</span>
+                </div>
+                <div class="driver-photo-container" style="background-image: url('lindblad ong.jpg');">
+                    <span class="pill-tag" style="position: absolute; bottom: 12px; left: 12px;">#41</span>
+                </div>
+                <div class="driver-content">
+                    <h2 style="font-family: var(--display); font-size: 24px; line-height: 1;">ARVID LINDBLAD</h2>
+                    <p style="font-size: 11px; color: #555;">ROOKIE // RED BULL FORD</p>
+                    <p class="handwritten-note" style="margin-top:0;">"Exciting young prospect making his full debut."</p>
+                    <div class="barcode" style="margin-top: 6px;"></div>
+                </div>
+            </article>
+
+            <!-- 9. AUDI -->
+            <article class="driver-col-card">
+                <div class="thermal-top" style="padding: 12px 16px; background: var(--bg-paper);">
+                    <span>PASS #27 // GER</span>
+                    <span>AUDI F1 TEAM</span>
+                </div>
+                <div class="driver-photo-container" style="background-image: url('HULkenberg ong.jpg');">
+                    <span class="pill-tag" style="position: absolute; bottom: 12px; left: 12px;">#27</span>
+                </div>
+                <div class="driver-content">
+                    <h2 style="font-family: var(--display); font-size: 24px; line-height: 1;">NICO HÜLKENBERG</h2>
+                    <p style="font-size: 11px; color: #555;">AUDI WORKS TEAM</p>
+                    <p class="handwritten-note" style="margin-top:0;">"Brings immense experience to Audi's factory entry."</p>
+                    <div class="barcode" style="margin-top: 6px;"></div>
+                </div>
+            </article>
+
+            <article class="driver-col-card">
+                <div class="thermal-top" style="padding: 12px 16px; background: var(--bg-paper);">
+                    <span>PASS #05 // BRA</span>
+                    <span>AUDI F1 TEAM</span>
+                </div>
+                <div class="driver-photo-container" style="background-image: url('bortoleto ong.jpg');">
+                    <span class="pill-tag" style="position: absolute; bottom: 12px; left: 12px;">#05</span>
+                </div>
+                <div class="driver-content">
+                    <h2 style="font-family: var(--display); font-size: 24px; line-height: 1;">GABRIEL BORTOLETO</h2>
+                    <p style="font-size: 11px; color: #555;">AUDI WORKS TEAM</p>
+                    <p class="handwritten-note" style="margin-top:0;">"Calculated race pace and exceptional tyre management."</p>
+                    <div class="barcode" style="margin-top: 6px;"></div>
+                </div>
+            </article>
+
+            <!-- 10. HAAS -->
+            <article class="driver-col-card">
+                <div class="thermal-top" style="padding: 12px 16px; background: var(--bg-paper);">
+                    <span>PASS #31 // FRA</span>
+                    <span>HAAS F1 TEAM</span>
+                </div>
+                <div class="driver-photo-container" style="background-image: url('poor ocon.jpg');">
+                    <span class="pill-tag" style="position: absolute; bottom: 12px; left: 12px;">#31</span>
+                </div>
+                <div class="driver-content">
+                    <h2 style="font-family: var(--display); font-size: 24px; line-height: 1;">ESTEBAN OCON</h2>
+                    <p style="font-size: 11px; color: #555;">HAAS-FERRARI</p>
+                    <p class="handwritten-note" style="margin-top:0;">"Tenacious battler delivering crucial points on Sundays."</p>
+                    <div class="barcode" style="margin-top: 6px;"></div>
+                </div>
+            </article>
+
+            <article class="driver-col-card">
+                <div class="thermal-top" style="padding: 12px 16px; background: var(--bg-paper);">
+                    <span>PASS #87 // GBR</span>
+                    <span>HAAS F1 TEAM</span>
+                </div>
+                <div class="driver-photo-container" style="background-image: url('bearman ong.jpg');">
+                    <span class="pill-tag" style="position: absolute; bottom: 12px; left: 12px;">#87</span>
+                </div>
+                <div class="driver-content">
+                    <h2 style="font-family: var(--display); font-size: 24px; line-height: 1;">OLIVER BEARMAN</h2>
+                    <p style="font-size: 11px; color: #555;">HAAS-FERRARI</p>
+                    <p class="handwritten-note" style="margin-top:0;">"Sharp reflexes and fearless overtaking ability."</p>
+                    <div class="barcode" style="margin-top: 6px;"></div>
+                </div>
+            </article>
+
+            <!-- 11. CADILLAC -->
+            <article class="driver-col-card">
+                <div class="thermal-top" style="padding: 12px 16px; background: var(--bg-paper);">
+                    <span>PASS #11 // MEX</span>
+                    <span>CADILLAC F1 TEAM</span>
+                </div>
+                <div class="driver-photo-container" style="background-image: url('perez ong.jpg');">
+                    <span class="pill-tag" style="position: absolute; bottom: 12px; left: 12px;">#11</span>
+                </div>
+                <div class="driver-content">
+                    <h2 style="font-family: var(--display); font-size: 24px; line-height: 1;">SERGIO PÉREZ</h2>
+                    <p style="font-size: 11px; color: #555;">CADILLAC-FERRARI</p>
+                    <p class="handwritten-note" style="margin-top:0;">"Brings veteran race-winning experience to the 11th team."</p>
+                    <div class="barcode" style="margin-top: 6px;"></div>
+                </div>
+            </article>
+
+            <article class="driver-col-card">
+                <div class="thermal-top" style="padding: 12px 16px; background: var(--bg-paper);">
+                    <span>PASS #77 // FIN</span>
+                    <span>CADILLAC F1 TEAM</span>
+                </div>
+                <div class="driver-photo-container" style="background-image: url('bottas ong.jpg');">
+                    <span class="pill-tag" style="position: absolute; bottom: 12px; left: 12px;">#77</span>
+                </div>
+                <div class="driver-content">
+                    <h2 style="font-family: var(--display); font-size: 24px; line-height: 1;">VALTTERI BOTTAS</h2>
+                    <p style="font-size: 11px; color: #555;">CADILLAC-FERRARI</p>
+                    <p class="handwritten-note" style="margin-top:0;">"Blistering single-lap pace and stalwart leadership."</p>
+                    <div class="barcode" style="margin-top: 6px;"></div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+
+    <footer class="f1-footer">
+        <span>© 2026 F1 ARCHIVE PROJECT // COMPLETE GRID MANIFEST</span>
+        <span>ALL 22 DOSSIERS VERIFIED</span>
+    </footer>
+</body>
+</html>

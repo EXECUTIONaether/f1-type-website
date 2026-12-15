@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>F1 ARCHIVE // CONTACT</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="top-bar">
+        <span>PADDOCK COMMUNICATIONS // RADIO DESK</span>
+    </div>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">F1 // ARCHIVE</a>
+        <nav class="nav-links">
+            <a href="index.html">Latest</a>
+            <a href="video.html">Video</a>
+            <a href="grill-the-grid.html">Grill The Grid</a>
+            <a href="drivers.html">Drivers</a>
+            <a href="teams.html">Teams</a>
+            <a href="about.html">About</a>
+            <a href="contact.html" class="active">Contact</a>
+            <a href="schedule.html">Schedule</a>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <!-- PASTE YOUR FORMSPREE URL INTO THE ACTION ATTRIBUTE BELOW -->
+        <form class="contact-form" action="https://formspree.io/f/mrpqpger" method="POST">
+            <div style="text-align: center; margin-bottom: 10px;">
+                <span class="pill-tag">PIT WALL FEEDBACK</span>
+                <h2 style="font-family: var(--display); font-size: 28px; margin-top: 8px;">SEND A DISPATCH</h2>
+            </div>
+
+            <div class="form-group">
+                <label for="name">YOUR NAME:</label>
+                <input type="text" id="name" name="name" placeholder="E.G. MAX V." required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">YOUR EMAIL:</label>
+                <input type="email" id="email" name="email" placeholder="name@example.com" required>
+            </div>
+
+            <div class="form-group">
+                <label for="message">FEEDBACK / ADDITION REQUEST:</label>
+                <textarea id="message" name="message" rows="5" placeholder="Tell me what you want added to the site..." required></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">TRANSMIT MESSAGE →</button>
+        </form>
+    </main>
+
+    <footer class="f1-footer">
+        <span>© 2026 F1 ARCHIVE PROJECT // CONTACT DESK</span>
+        <a href="#" id="reopenDisclaimerBtn" style="color:inherit; text-decoration:underline;">FAN DISCLAIMER</a>
+        <span>SECURE TRANSMISSION</span>
+    </footer>
+</body>
+</html>
