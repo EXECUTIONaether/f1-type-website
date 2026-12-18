@@ -33,7 +33,6 @@
         <span class="cd-timer" id="cdTimer">--D : --H : --M : --S</span>
     </div>
 
-    <!-- MAXIMIZED POSTER HERO -->
     <section class="hero-container">
         <div class="main-feature">
             <div class="poster-meta">
@@ -67,7 +66,6 @@
         </div>
     </section>
 
-    <!-- THERMAL TICKET STANDINGS -->
     <section class="content-section">
         <div class="section-header">
             <h2 class="section-title">CHAMPIONSHIP MANIFEST</h2>
@@ -125,7 +123,6 @@
         </div>
     </section>
 
-    <!-- TELEMETRY LAP + POLL -->
     <section class="content-section">
         <div class="split-grid">
             <div class="circuit-box">
@@ -159,6 +156,26 @@
         <a href="#" id="reopenDisclaimerBtn" style="color:inherit; text-decoration:underline;">FAN DISCLAIMER</a>
         <span>LOOK AHEAD // NEVER LOOK BACK</span>
     </footer>
+
+    <!-- F1 PIT-WALL CHATBOT -->
+<div id="f1ChatWidget" style="position:fixed; bottom:20px; right:20px; width:320px; background:#f2efe9; color:#111113; border:2px solid #111113; border-radius:10px; overflow:hidden; font-family:var(--mono, monospace); z-index:9998; box-shadow:0 12px 30px rgba(0,0,0,0.45);">
+  <div style="background:#111113; color:#f2efe9; padding:10px 14px; font-size:12px; font-weight:700; display:flex; justify-content:space-between; align-items:center;">
+    <span>RADIO // ASK F1 AI</span>
+    <button id="chatToggleBtn" style="background:none; border:none; color:#ff4d00; font-weight:700; cursor:pointer;">_</button>
+  </div>
+  <div id="chatBody" style="display:flex; flex-direction:column;">
+    <div id="chatMessages" style="height:240px; overflow-y:auto; padding:12px; font-size:12px; display:flex; flex-direction:column; gap:8px;">
+      <div style="background:#e4e0d6; padding:8px; border-radius:6px;">
+        <strong>ENGINEER:</strong> Copy that! Ask me anything about Formula 1—rules, history, tracks, or teams.
+      </div>
+    </div>
+    <form id="chatForm" style="display:flex; border-top:1.5px solid #111113;">
+      <input id="chatInput" type="text" placeholder="Ask about F1..." required
+        style="flex:1; padding:10px; border:none; font-family:inherit; font-size:12px; outline:none;">
+      <button type="submit" style="background:#e10600; color:#fff; border:none; padding:0 14px; font-weight:700; cursor:pointer;">SEND</button>
+    </form>
+  </div>
+</div>
 
     <script src="script.js"></script>
 </body>
